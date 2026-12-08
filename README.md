@@ -16,7 +16,6 @@ Popa Marius, grupa SI261
 | Laboratorul 11 · Obiecte și clase | [arsenal/windows](arsenal/windows/) | [Raport PDF](Lab11_PopaMarius.pdf) |
 | Laboratorul 13 · with și pytest | [arsenal/forensics](arsenal/forensics/) și [reparare](reparare/) | [Raport PDF](Lab13_PopaMarius.pdf) |
 | Exercițiul Trusa HTTP | [Popa_Marius](Popa_Marius/) | |
-| Examen · Atestarea 1 | [Examen/1](Examen/1/) | |
 
 Numărul laboratorului 1 este cel de pe coperta raportului web. Pentru laboratoarele 3, 5, 7 și 12 nu am identificat fișiere marcate cu aceste numere.
 
@@ -81,9 +80,3 @@ Numărul laboratorului 1 este cel de pe coperta raportului web. Pentru laboratoa
 - [httptools.py](Popa_Marius/httptools.py) conține funcțiile pentru cereri, anteturi, răspunsuri și sesiuni HTTP.
 - [main.py](Popa_Marius/main.py) rulează trusa și afișează rezultatele.
 - [requirements.txt](Popa_Marius/requirements.txt) declară biblioteca `requests`.
-
-### Examen și fișiere tehnice
-
-- [Examen/1/checker.py](Examen/1/checker.py) conține funcțiile pentru exercițiile de verificare HTTP.
-- [Examen/1/main.py](Examen/1/main.py) rulează exemplele pentru atestare.
-- `__init__.py` marchează pachetele Python. `.gitignore` exclude fișierele generate de Python și pytest, iar `.gitkeep` a fost folosit pentru a păstra folderul examenului când era gol.
